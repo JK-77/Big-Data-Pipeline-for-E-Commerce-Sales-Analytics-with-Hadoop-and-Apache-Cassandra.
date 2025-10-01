@@ -1,0 +1,5 @@
+1	Laptop	365000.0
+2	Mobile	209000.0
+3	Camera	200000.0
+4	Tablet	120000.0
+5	Smartwatch	87000.0
